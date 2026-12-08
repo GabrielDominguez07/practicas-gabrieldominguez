@@ -1,0 +1,57 @@
+/*Documento CSS*/
+
+* {margin: 0;
+   padding: 0;}
+
+body {margin-top: 200px;}
+
+.container { width: 300px;
+             margin: auto;
+             padding: 16px;
+             box-sizing: border-box;
+             display: flex;
+             flex-direction: column;}
+
+.items { width: 100%;
+         min-height: 1px;
+         font-size: 250px;
+         text-align: center;
+          padding: 16px;
+         box-sizing: border-box; }
+
+.items i {color: green;}
+
+.items i:hover {color: rgb(0, 0, 0);}
+
+.items i:active {color: rgb(11, 63, 4);}
+
+.items i.fb:hover {color: blue;}
+
+/*Breakpoint 768*/
+
+@media only screen and (min-width:768px) {
+
+.container { flex-direction: row;
+             justify-content: space-between; }
+
+.items { width: 31%;
+         font-size: 200px;
+         min-height: 1px; }
+
+}
+
+/*Breakpoint 1380*/
+
+@media only screen and (min-width:1380px) {
+
+.container { justify-content: center;
+             width: 250px; }
+
+.items { font-size: 3em;
+         padding: 0px; }
+
+}
+
+
+
+
